@@ -14,7 +14,7 @@
 
 - Webcam-Based Person Detection, Tracking, and Centering — 基于网络摄像头的行人检测、跟踪与居中系统
 - Final Project Presentation — 期末项目演示
-- Hye Ran Yoo 041145212 — Hye Ran Yoo 041145212
+- Hye Ran Yoo TEAMMATE_ID — Hye Ran Yoo TEAMMATE_ID
 - Peng Wang 041107730 — Peng Wang 041107730
 - April 2026 — 2026年4月
 
@@ -467,7 +467,7 @@ Presenter: Peng Wang — 讲者: Peng Wang
 
 **Questions & Answers — 问答环节**
 - Thank you for your attention! — 感谢倾听！
-- Hye Ran Yoo 041145212 | Peng Wang 041107730 — Hye Ran Yoo 041145212 | Peng Wang 041107730
+- Hye Ran Yoo TEAMMATE_ID | Peng Wang 041107730 — Hye Ran Yoo TEAMMATE_ID | Peng Wang 041107730
 - CST8508 – Machine Vision | April 2026 — CST8508 – 机器视觉 | 2026年4月
 
 > **📝 Notes:**

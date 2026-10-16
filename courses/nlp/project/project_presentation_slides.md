@@ -2,7 +2,7 @@
 
 > Source: `CST 8507_Project_Presentation_v3.pdf`
 > Total slides: 21
-> Presenters: Hye Ran Yoo (041145212) | Peng Wang (041107730)
+> Presenters: Hye Ran Yoo (TEAMMATE_ID) | Peng Wang (041107730)
 > Course: CST8507 Natural Language Processing | April 3, 2026
 
 ---

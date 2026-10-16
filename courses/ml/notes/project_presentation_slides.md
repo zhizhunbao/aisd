@@ -623,6 +623,6 @@ All use contamination ≈ 10% — 所有方法使用约10%的污染率
 
 Thank you for your attention! — 感谢您的关注！
 
-**Hye Ran Yoo** (041145212) | **Peng Wang** (041107730) | **Yinyuan Chen** (041146649)
+**Hye Ran Yoo** (TEAMMATE_ID) | **Peng Wang** (041107730) | **Yinyuan Chen** (TEAMMATE_ID)
 
 CST 8506 – Machine Learning | Group 8 | Algonquin College — 机器学习 | 第8组 | 亚岗昆学院
